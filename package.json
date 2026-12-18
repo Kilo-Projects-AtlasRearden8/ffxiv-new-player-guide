@@ -1,0 +1,12 @@
+{
+  "name": "ffxiv-new-player-guide",
+  "version": "1.0.0",
+  "description": "A spoiler-free beginner manual for new Final Fantasy XIV players, published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
